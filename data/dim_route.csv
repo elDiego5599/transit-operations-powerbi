@@ -1,0 +1,162 @@
+route_id,route_short_name,route_long_name,mode,route_type,route_color
+1,1,Harvard Square - Nubian Station,bus,3,FFC72C
+10,10,City Point - Arlington Station,bus,3,FFC72C
+100,100,Elm Street - Wellington Station,bus,3,FFC72C
+101,101,Malden Center Station - Sullivan Square Station via Winter Hill,bus,3,FFC72C
+104,104,Malden Center Station - Airport Station,bus,3,FFC72C
+105,105,Malden Center Station - Sullivan Square Station via Newland Street Housing,bus,3,FFC72C
+106,106,Lebanon Loop - Wellington Station,bus,3,FFC72C
+108,108,Linden Square - Wellington Station,bus,3,FFC72C
+109,109,Linden Square - Harvard Square via Sullivan,bus,3,FFC72C
+11,11,City Point - Chauncy Street & Summer Street,bus,3,FFC72C
+110,110,Wonderland Station - Wellington Station,bus,3,FFC72C
+111,111,Woodlawn - Haymarket Station,bus,3,FFC72C
+112,112,Wellington Station - Wood Island Station,bus,3,FFC72C
+114,114,Market Basket - Maverick Station,bus,3,FFC72C
+116,116,Wonderland Station - Maverick Station,bus,3,FFC72C
+119,119,Northgate Shopping Center - Beachmont Station,bus,3,FFC72C
+120,120,Orient Heights Station - Jeffries Point,bus,3,FFC72C
+121,121,Wood Island Station - Maverick Station,bus,3,FFC72C
+131,131,Melrose Highlands - Malden Center Station,bus,3,FFC72C
+132,132,Redstone Shopping Center - Malden Center Station,bus,3,FFC72C
+134,134,North Woburn - Wellington Station,bus,3,FFC72C
+137,137,Reading Depot - Malden Center Station,bus,3,FFC72C
+14,14,Roslindale Square - Heath Street,bus,3,FFC72C
+15,15,Fields Corner Station - Ruggles Station,bus,3,FFC72C
+16,16,Forest Hills Station - Andrew Station or Harbor Point,bus,3,FFC72C
+17,17,Fields Corner Station - Andrew Station,bus,3,FFC72C
+171,171,Logan Airport Terminals - Nubian Station,bus,3,FFC72C
+18,18,Ashmont Station - Andrew Station,bus,3,FFC72C
+19,19,Fields Corner Station - Kenmore or Ruggles Station,bus,3,FFC72C
+195,195,Lemuel Shattuck Hospital - Park Street & Tremont Street,bus,3,FFC72C
+201,201,Fields Corner Loop via Neponset Avenue,bus,3,FFC72C
+202,202,Fields Corner Loop via Adams Street,bus,3,FFC72C
+21,21,Ashmont Station - Forest Hills Station,bus,3,FFC72C
+210,210,Quincy Center Station - Fields Corner Station,bus,3,FFC72C
+211,211,Quincy Center Station - Squantum,bus,3,FFC72C
+215,215,Quincy Center Station - Ashmont Station via West Quincy,bus,3,FFC72C
+216,216,Houghs Neck - Quincy Center Station via Germantown,bus,3,FFC72C
+217,217,Quincy Center Station - Ashmont Station,bus,3,FFC72C
+22,22,Ashmont Station - Ruggles Station via Talbot Avenue,bus,3,FFC72C
+220,220,Hingham Depot - Quincy Center Station,bus,3,FFC72C
+222,222,Lovell Corners - Quincy Center Station,bus,3,FFC72C
+225,225,Weymouth Landing - Quincy Center Station,bus,3,FFC72C
+226,226,Columbian Square - Braintree Station,bus,3,FFC72C
+23,23,Ashmont Station - Ruggles Station via Washington Street,bus,3,FFC72C
+230,230,Montello Station - Quincy Center Station,bus,3,FFC72C
+236,236,South Shore Plaza - Quincy Center Station,bus,3,FFC72C
+238,238,Holbrook/Randolph Station - Quincy Center Station,bus,3,FFC72C
+24,24,Wakefield Avenue & Truman Parkway - Ashmont Station,bus,3,FFC72C
+240,240,Avon Square - Ashmont Station,bus,3,FFC72C
+245,245,Quincy Center Station - Mattapan Station,bus,3,FFC72C
+26,26,Ashmont Station - Norfolk Street Loop,bus,3,FFC72C
+28,28,Mattapan Station - Ruggles Station,bus,3,FFC72C
+29,29,Mattapan Station - Jackson Square Station,bus,3,FFC72C
+30,30,Mattapan Station - Forest Hills Station via Cummins Highway and Roslindale Square,bus,3,FFC72C
+31,31,Mattapan Station - Forest Hills Station via Morton Street,bus,3,FFC72C
+32,32,Wolcott Square - Forest Hills Station,bus,3,FFC72C
+33,33,River Street & Milton Street - Mattapan Station,bus,3,FFC72C
+34,34,Dedham Mall - Forest Hills Station,bus,3,FFC72C
+34E,34E,Walpole Center - Forest Hills Station,bus,3,FFC72C
+35,35,Dedham Mall or Stimson Street - Forest Hills Station,bus,3,FFC72C
+350,350,North Burlington - Alewife Station,bus,3,FFC72C
+351,351,"Bedford Woods Drive - Third Avenue, Burlington",bus,3,FFC72C
+354,354,"North Burlington - State Street, Boston",bus,3,FFC72C
+36,36,Millennium Park or VA Hospital - Forest Hills Station,bus,3,FFC72C
+37,37,Baker Street & Vermont Street - Forest Hills Station,bus,3,FFC72C
+38,38,Wren Street - Forest Hills Station,bus,3,FFC72C
+39,39,Forest Hills Station - Back Bay Station,bus,3,FFC72C
+4,4,North Station - Design Center,bus,3,FFC72C
+40,40,Georgetowne - Forest Hills Station,bus,3,FFC72C
+41,41,Centre Street & Eliot Street - JFK/UMass Station,bus,3,FFC72C
+411,411,Kennedy Drive or Jack Satter House - Malden Center Station,bus,3,FFC72C
+42,42,Forest Hills Station - Nubian Station,bus,3,FFC72C
+424,424,Eastern Avenue & Essex Street - Wonderland Station,bus,3,FFC72C
+426,426,"Central Square, Lynn - Haymarket or Wonderland Station",bus,3,FFC72C
+428,428,Oaklandvale - Haymarket Station,bus,3,FFC72C
+429,429,"Northgate Shopping Center - Central Square, Lynn",bus,3,FFC72C
+43,43,Ruggles Station - Park Street Station,bus,3,FFC72C
+430,430,Saugus Center - Malden Center Station,bus,3,FFC72C
+435,435,"Liberty Tree Mall - Central Square, Lynn via Peabody Square",bus,3,FFC72C
+436,436,"Liberty Tree Mall - Central Square, Lynn via Goodwin Circle",bus,3,FFC72C
+439,439,Nahant - Wonderland Station,bus,3,FFC72C
+44,44,Jackson Square Station - Ruggles Station,bus,3,FFC72C
+441,441,Marblehead - Wonderland Station via Paradise Road,bus,3,FFC72C
+441442,441/442,Marblehead - Wonderland Station,bus,3,FFC72C
+442,442,Marblehead - Wonderland Station via Humphrey Street,bus,3,FFC72C
+45,45,Franklin Park - Ruggles Station,bus,3,FFC72C
+450,450,Salem Depot - Wonderland or Haymarket Station,bus,3,FFC72C
+451,451,North Beverly Station - Salem Depot,bus,3,FFC72C
+455,455,Salem Depot - Wonderland Station,bus,3,FFC72C
+456,456,"Salem Depot - Central Square, Lynn",bus,3,FFC72C
+465,465,Danvers Square - Salem Depot via Liberty Tree Mall,bus,3,FFC72C
+47,47,"Central Square, Cambridge - Broadway Station",bus,3,FFC72C
+50,50,Cleary Square - Forest Hills Station,bus,3,FFC72C
+501,501,Brighton Center - Federal Street & Franklin Street,bus,3,FFC72C
+504,504,Watertown Yard - Federal Street & Franklin Street,bus,3,FFC72C
+505,505,Waltham Center - Federal Street & Franklin Street,bus,3,FFC72C
+51,51,Reservoir Station - Forest Hills Station,bus,3,FFC72C
+52,52,Dedham Mall - Watertown Yard,bus,3,FFC72C
+55,55,West Fenway - Arlington Station,bus,3,FFC72C
+553,553,Roberts - Newton Corner,bus,3,FFC72C
+554,554,Waverley Square - Newton Corner,bus,3,FFC72C
+556,556,Waltham Highlands - Newton Corner,bus,3,FFC72C
+558,558,Riverside Station - Newton Corner,bus,3,FFC72C
+57,57,Watertown Yard - Kenmore Station,bus,3,FFC72C
+59,59,Needham Junction - Watertown Square,bus,3,FFC72C
+60,60,Chestnut Hill - Kenmore Station,bus,3,FFC72C
+61,61,North Waltham - Waltham Center,bus,3,FFC72C
+62,62,Bedford VA Hospital - Alewife Station,bus,3,FFC72C
+64,64,Oak Square - Kendall/MIT Station,bus,3,FFC72C
+65,65,Brighton Center - Ruggles Station,bus,3,FFC72C
+66,66,Harvard Square - Nubian Station,bus,3,FFC72C
+67,67,Turkey Hill - Alewife Station,bus,3,FFC72C
+68,68,Harvard Square - Kendall/MIT Station,bus,3,FFC72C
+69,69,Harvard Square - Lechmere Station,bus,3,FFC72C
+7,7,City Point - Otis Street & Summer Street,bus,3,FFC72C
+70,70,Market Place Drive or Waltham Center - University Park,bus,3,FFC72C
+708,CT3,Beth Israel Deaconess Hospital - Andrew Station,bus,3,FFC72C
+71,71,Watertown Square - Harvard Station,bus,3,FFC72C
+712,712,Point Shirley - Orient Heights Station via Revere Street,bus,3,FFC72C
+713,713,Point Shirley - Orient Heights Station via Winthrop Center,bus,3,FFC72C
+714,714,Hull Ferry - Hingham Depot,bus,3,FFC72C
+716,716,Canton Village Shoppes - Mattapan Station,bus,3,FFC72C
+73,73,Waverley Square - Harvard Station,bus,3,FFC72C
+74,74,Belmont Center - Harvard via Concord Avenue,bus,3,FFC72C
+741,SL1,Logan Airport Terminals - South Station,bus,3,7C878E
+742,SL2,Design Center - South Station,bus,3,7C878E
+743,SL3,Chelsea Station - South Station,bus,3,7C878E
+746,SLW,Silver Line Way - South Station,bus,3,7C878E
+749,SL5,Nubian Station - Temple Place,bus,3,7C878E
+75,75,Belmont Center - Harvard via Huron Avenue,bus,3,FFC72C
+751,SL4,Nubian Station - South Station,bus,3,7C878E
+76,76,Lincoln Lab - Alewife Station,bus,3,FFC72C
+77,77,Arlington Heights - Harvard Station,bus,3,FFC72C
+78,78,Arlmont Village - Harvard Station,bus,3,FFC72C
+8,8,Harbor Point - Kenmore Station,bus,3,FFC72C
+80,80,Arlington Center - Lechmere Station,bus,3,FFC72C
+83,83,"Rindge Avenue - Central Square, Cambridge",bus,3,FFC72C
+85,85,Assembly Row - Ruggles Station,bus,3,FFC72C
+86,86,Harvard Square - Reservoir Station,bus,3,FFC72C
+87,87,Arlington Center - Lechmere Station,bus,3,FFC72C
+88,88,Clarendon Hill - Lechmere Station,bus,3,FFC72C
+89,89,Clarendon Hill or Davis Station - Sullivan Square Station,bus,3,FFC72C
+8993,89/93,Clarendon Hill - Haymarket Station,bus,3,FFC72C
+9,9,City Point - Copley Square,bus,3,FFC72C
+90,90,Davis Station - Assembly Row,bus,3,FFC72C
+91,91,"Sullivan Square Station - Central Square, Cambridge",bus,3,FFC72C
+92,92,Sullivan Square Station - Downtown via Main Street,bus,3,FFC72C
+93,93,Sullivan Square Station - Downtown via Bunker Hill Street,bus,3,FFC72C
+94,94,Medford Square - Davis Station,bus,3,FFC72C
+95,95,West Medford or Arlington Center - Sullivan Square Station,bus,3,FFC72C
+96,96,Medford Square - Harvard Station,bus,3,FFC72C
+97,97,Malden Center Station - Wellington Station,bus,3,FFC72C
+99,99,Woodland Road - Wellington Station,bus,3,FFC72C
+Blue,,Blue Line,subway,1,003DA5
+Green-B,B,Green Line B,light_rail,0,00843D
+Green-C,C,Green Line C,light_rail,0,00843D
+Green-D,D,Green Line D,light_rail,0,00843D
+Green-E,E,Green Line E,light_rail,0,00843D
+Mattapan,,Mattapan Line,light_rail,0,DA291C
+Orange,,Orange Line,subway,1,ED8B00
+Red,,Red Line,subway,1,DA291C

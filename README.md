@@ -46,5 +46,5 @@ Star schema, two facts at different grains:
 ## Limits
 
 - Fixed three-week snapshot, not a live report.
-- Headway metrics exist only for frequent routes with enough vehicle coverage (53 routes); on-time covers 159.
+- Headway events cover 157 routes with uneven sample sizes, so the report shows the sample size next to each headway metric; on-time covers 159.
 - Bunching is near zero on rail, so it supports diagnosis but not route ranking.
