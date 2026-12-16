@@ -19,7 +19,7 @@ Show a manager how I present operational data for fast decisions: a two-page Pow
 2. Build model and measures in Power BI; validate totals against the pipeline.
 3. Build page 1 (System pulse) and page 2 (Diagnose).
 4. Write three recommendations from the data, each tied to a route and time window.
-5. Capture clean screenshots, update README, publish to LinkedIn Featured.
+5. Capture clean screenshots and update the README.
 
 ## Out of scope
 Segment speeds, maps, refresh automation, row-level security, service publishing, custom themes, CI.
