@@ -30,7 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Bunching: headway < 0.25x scheduled p50 | Gapping: headway > 1.5x scheduled p50 | Right-click a route to drill through",
+                    "value": "Bunching < 0.25x sched p50 | Gapping > 1.5x sched p50 | Right-click route to drill through",
                     "textStyle": {
                       "fontSize": "10pt"
                     }

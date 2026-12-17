@@ -26,7 +26,8 @@
                   "Property": "route_short_name"
                 }
               },
-              "queryRef": "dim_route.route_short_name"
+              "queryRef": "dim_route.route_short_name",
+              "displayName": "Route"
             },
             {
               "field": {
@@ -39,7 +40,8 @@
                   "Property": "mode"
                 }
               },
-              "queryRef": "dim_route.mode"
+              "queryRef": "dim_route.mode",
+              "displayName": "Mode"
             },
             {
               "field": {
@@ -52,7 +54,8 @@
                   "Property": "On-Time %"
                 }
               },
-              "queryRef": "_Measures.On-Time %"
+              "queryRef": "_Measures.On-Time %",
+              "displayName": "On-Time %"
             },
             {
               "field": {
@@ -65,7 +68,8 @@
                   "Property": "Bunching %"
                 }
               },
-              "queryRef": "_Measures.Bunching %"
+              "queryRef": "_Measures.Bunching %",
+              "displayName": "Bunch %"
             },
             {
               "field": {
@@ -78,7 +82,8 @@
                   "Property": "Gapping %"
                 }
               },
-              "queryRef": "_Measures.Gapping %"
+              "queryRef": "_Measures.Gapping %",
+              "displayName": "Gap %"
             },
             {
               "field": {
@@ -91,7 +96,8 @@
                   "Property": "Headway p50 (min)"
                 }
               },
-              "queryRef": "_Measures.Headway p50 (min)"
+              "queryRef": "_Measures.Headway p50 (min)",
+              "displayName": "p50 (m)"
             },
             {
               "field": {
@@ -104,7 +110,8 @@
                   "Property": "Headway p90 (min)"
                 }
               },
-              "queryRef": "_Measures.Headway p90 (min)"
+              "queryRef": "_Measures.Headway p90 (min)",
+              "displayName": "p90 (m)"
             },
             {
               "field": {
@@ -117,7 +124,8 @@
                   "Property": "Headway Sample Size"
                 }
               },
-              "queryRef": "_Measures.Headway Sample Size"
+              "queryRef": "_Measures.Headway Sample Size",
+              "displayName": "HW (n)"
             },
             {
               "field": {
@@ -130,7 +138,8 @@
                   "Property": "Is Critical Route"
                 }
               },
-              "queryRef": "_Measures.Is Critical Route"
+              "queryRef": "_Measures.Is Critical Route",
+              "displayName": "Crit"
             }
           ]
         }

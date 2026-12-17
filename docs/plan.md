@@ -12,14 +12,14 @@ Show a manager how I present operational data for fast decisions: a two-page Pow
 | Facts | `fact_route_hour`, `fact_headway` | Rates come from route-hour; percentiles need events |
 | Dims | `dim_route`, `dim_date`, `dim_hour` | Enough for hour and day filters, nothing more |
 | Critical route | 100+ valid observations and on-time 10+ points below system | Bunching is sparse, on-time covers 159 routes |
-| Authoring | Power BI Desktop on Windows | Desktop has no macOS build; commit `.pbix` and PNGs |
+| Authoring | Power BI Desktop on Windows (PBIP) | Desktop has no macOS build; commit `.pbip` (TMDL + PBIR) and PNGs |
 
 ## Steps
-1. Add `export_marts.py` (DuckDB read-only to CSV) and generate `data/`.
-2. Build model and measures in Power BI; validate totals against the pipeline.
-3. Build page 1 (System pulse) and page 2 (Diagnose).
-4. Write three recommendations from the data, each tied to a route and time window.
-5. Capture clean screenshots and update the README.
+1. [x] Add `export_marts.py` (DuckDB read-only to CSV) and generate `data/`.
+2. [x] Build model and measures in Power BI; validate totals against `baseline_metrics.py`.
+3. [x] Build page 1 (System pulse) and page 2 (Diagnose).
+4. [x] Write three recommendations from the data, each tied to a route and time window.
+5. [x] Capture clean screenshots and update the README.
 
 ## Out of scope
 Segment speeds, maps, refresh automation, row-level security, service publishing, custom themes, CI.
