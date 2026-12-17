@@ -1,0 +1,27 @@
+table dim_hour
+	lineageTag: 33333333-0002-0000-0000-000000000001
+
+	column hour
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: 33333333-0002-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: hour
+
+	column period
+		dataType: string
+		lineageTag: 33333333-0002-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: period
+
+	partition dim_hour = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataDir & "\dim_hour.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"hour", Int64.Type}, {"period", type text}})
+				in
+				    #"Changed Type"
+

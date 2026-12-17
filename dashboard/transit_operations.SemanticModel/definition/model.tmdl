@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_date","dim_hour","dim_route","fact_route_hour","fact_headway","DataDir"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_date
+ref table dim_hour
+ref table dim_route
+ref table fact_route_hour
+ref table fact_headway
+ref table _Measures
+ref table DateTableTemplate_d4ee291f-ae6c-4dc3-b251-e69996cafe43
+ref table LocalDateTable_49ec65a9-7fc8-467c-99c9-208bfe7b3e4a
+
+ref cultureInfo en-US
+

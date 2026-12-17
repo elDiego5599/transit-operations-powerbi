@@ -1,0 +1,5 @@
+expression DataDir = "c:\Users\Diego\Documents\transit-operations-powerbi\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 11111111-0000-0000-0000-000000000001
+
+	annotation PBI_ResultType = Text
+

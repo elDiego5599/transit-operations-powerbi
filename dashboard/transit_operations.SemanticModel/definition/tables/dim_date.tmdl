@@ -1,0 +1,34 @@
+table dim_date
+	lineageTag: 33333333-0001-0000-0000-000000000001
+
+	column service_date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 33333333-0001-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: service_date
+
+		variation Variation
+			isDefault
+			relationship: de3b14ba-3564-42d8-8ea3-bc77e23ff581
+			defaultHierarchy: LocalDateTable_49ec65a9-7fc8-467c-99c9-208bfe7b3e4a.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column day_type
+		dataType: string
+		lineageTag: 33333333-0001-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: day_type
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataDir & "\dim_date.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"service_date", type date}, {"day_type", type text}})
+				in
+				    #"Changed Type"
+

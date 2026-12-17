@@ -1,0 +1,73 @@
+table fact_headway
+	lineageTag: 33333333-0005-0000-0000-000000000001
+
+	column service_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 33333333-0005-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: service_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column route_id
+		dataType: string
+		lineageTag: 33333333-0005-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: route_id
+
+	column direction_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 33333333-0005-0000-0000-000000000004
+		summarizeBy: none
+		sourceColumn: direction_id
+
+	column station_id
+		dataType: string
+		lineageTag: 33333333-0005-0000-0000-000000000005
+		summarizeBy: none
+		sourceColumn: station_id
+
+	column stop_id
+		dataType: string
+		lineageTag: 33333333-0005-0000-0000-000000000006
+		summarizeBy: none
+		sourceColumn: stop_id
+
+	column local_hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 33333333-0005-0000-0000-000000000007
+		summarizeBy: none
+		sourceColumn: local_hour
+
+	column headway_s
+		dataType: double
+		lineageTag: 33333333-0005-0000-0000-000000000008
+		summarizeBy: none
+		sourceColumn: headway_s
+
+	column scheduled_headway_p50_s =
+			LOOKUPVALUE(
+				fact_route_hour[scheduled_headway_p50_s],
+				fact_route_hour[service_date], fact_headway[service_date],
+				fact_route_hour[route_id], fact_headway[route_id],
+				fact_route_hour[direction_id], fact_headway[direction_id],
+				fact_route_hour[local_hour], fact_headway[local_hour],
+				fact_route_hour[station_id], fact_headway[station_id]
+			)
+		dataType: double
+		lineageTag: 33333333-0005-0000-0000-000000000009
+		summarizeBy: none
+
+	partition fact_headway = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataDir & "\fact_headway.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"service_date", type date}, {"route_id", type text}, {"direction_id", Int64.Type}, {"station_id", type text}, {"stop_id", type text}, {"local_hour", Int64.Type}, {"headway_s", type number}})
+				in
+				    #"Changed Type"
+

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "p1_rec_2",
+  "position": {
+    "x": 440,
+    "y": 496,
+    "z": 12000,
+    "height": 208,
+    "width": 400,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "2. Apply Interval Holding on Bus Routes 28 & 16",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Routes 28 (44.3% on-time, n=7,405) and 16 (46.2% on-time, n=4,520) show severe bunching (14.4%-14.5%) paired with gapping (19.4%). Action: switch dispatch from schedule adherence to headway-based holding at key terminals.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
