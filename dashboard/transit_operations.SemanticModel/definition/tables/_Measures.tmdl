@@ -65,6 +65,10 @@ table _Measures
 		formatString: 0.0%
 		lineageTag: 33333333-0006-0000-0000-000000000025
 
+	measure 'Critical Flag' = IF(ISINSCOPE(dim_route[route_label]), [Is Critical Route], [Critical Routes Count])
+		formatString: 0
+		lineageTag: 33333333-0006-0000-0000-000000000026
+
 	column _dummy
 		dataType: int64
 		isHidden

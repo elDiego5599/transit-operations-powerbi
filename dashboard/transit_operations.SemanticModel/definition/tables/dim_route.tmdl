@@ -39,13 +39,20 @@ table dim_route
 		summarizeBy: none
 		sourceColumn: route_color
 
+	column route_label
+		dataType: string
+		lineageTag: 33333333-0003-0000-0000-000000000008
+		summarizeBy: none
+		sourceColumn: route_label
+
 	partition dim_route = m
 		mode: import
 		source =
 				let
 				    Source = Csv.Document(File.Contents(DataDir & "\dim_route.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"route_id", type text}, {"route_short_name", type text}, {"route_long_name", type text}, {"mode", type text}, {"route_type", Int64.Type}, {"route_color", type text}})
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"route_id", type text}, {"route_short_name", type text}, {"route_long_name", type text}, {"mode", type text}, {"route_type", Int64.Type}, {"route_color", type text}}),
+				    #"Added Route Label" = Table.AddColumn(#"Changed Type", "route_label", each if [route_short_name] = null or Text.Trim([route_short_name]) = "" then [route_id] else [route_short_name], type text)
 				in
-				    #"Changed Type"
+				    #"Added Route Label"
 

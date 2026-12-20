@@ -22,8 +22,3 @@ relationship 22222222-0000-0000-0000-000000000006
 	fromColumn: fact_headway.route_id
 	toColumn: dim_route.route_id
 
-relationship de3b14ba-3564-42d8-8ea3-bc77e23ff581
-	joinOnDateBehavior: datePartOnly
-	fromColumn: dim_date.service_date
-	toColumn: LocalDateTable_49ec65a9-7fc8-467c-99c9-208bfe7b3e4a.Date
-

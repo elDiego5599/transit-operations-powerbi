@@ -9,11 +9,6 @@ table dim_date
 		summarizeBy: none
 		sourceColumn: service_date
 
-		variation Variation
-			isDefault
-			relationship: de3b14ba-3564-42d8-8ea3-bc77e23ff581
-			defaultHierarchy: LocalDateTable_49ec65a9-7fc8-467c-99c9-208bfe7b3e4a.'Date Hierarchy'
-
 		annotation UnderlyingDateTimeDataType = Date
 
 	column day_type
