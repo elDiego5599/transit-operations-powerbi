@@ -1,0 +1,78 @@
+table _Measures
+	lineageTag: 33333333-0006-0000-0000-000000000001
+
+	measure 'Valid Adherence Obs' = SUM(fact_route_hour[valid_adherence_count])
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000010
+
+	measure 'On-Time Obs' = SUM(fact_route_hour[on_time_count])
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000011
+
+	measure 'On-Time %' = DIVIDE([On-Time Obs], [Valid Adherence Obs])
+		formatString: 0.0%
+		lineageTag: 33333333-0006-0000-0000-000000000012
+
+	measure 'System On-Time %' = CALCULATE([On-Time %], ALL(dim_route))
+		formatString: 0.0%
+		lineageTag: 33333333-0006-0000-0000-000000000013
+
+	measure 'Shortfall (pp)' = [System On-Time %] - [On-Time %]
+		formatString: 0.0%
+		lineageTag: 33333333-0006-0000-0000-000000000014
+
+	measure 'Is Critical Route' = IF([Valid Adherence Obs] >= 100 && [Shortfall (pp)] >= 0.10, 1, 0)
+		formatString: 0
+		lineageTag: 33333333-0006-0000-0000-000000000015
+
+	measure 'Critical Routes Count' = COUNTROWS(FILTER(VALUES(dim_route[route_id]), [Is Critical Route] = 1))
+		formatString: 0
+		lineageTag: 33333333-0006-0000-0000-000000000016
+
+	measure 'Headway Sample Size' = COUNTROWS(fact_headway)
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000017
+
+	measure 'Headway p50 (min)' = DIVIDE(MEDIANX(fact_headway, fact_headway[headway_s]), 60)
+		formatString: 0.0
+		lineageTag: 33333333-0006-0000-0000-000000000018
+
+	measure 'Headway p90 (min)' = DIVIDE(PERCENTILEX.INC(fact_headway, fact_headway[headway_s], 0.9), 60)
+		formatString: 0.0
+		lineageTag: 33333333-0006-0000-0000-000000000019
+
+	measure 'Scheduled Headway p50 (min)' = DIVIDE(MEDIANX(fact_route_hour, fact_route_hour[scheduled_headway_p50_s]), 60)
+		formatString: 0.0
+		lineageTag: 33333333-0006-0000-0000-000000000020
+
+	measure 'Headway Baseline Sample' = COUNTROWS(FILTER(fact_headway, NOT(ISBLANK(fact_headway[scheduled_headway_p50_s])) && fact_headway[scheduled_headway_p50_s] > 0))
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000021
+
+	measure 'Bunching Events' = COUNTROWS(FILTER(fact_headway, NOT(ISBLANK(fact_headway[scheduled_headway_p50_s])) && fact_headway[scheduled_headway_p50_s] > 0 && fact_headway[headway_s] < 0.25 * fact_headway[scheduled_headway_p50_s]))
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000022
+
+	measure 'Gapping Events' = COUNTROWS(FILTER(fact_headway, NOT(ISBLANK(fact_headway[scheduled_headway_p50_s])) && fact_headway[scheduled_headway_p50_s] > 0 && fact_headway[headway_s] > 1.5 * fact_headway[scheduled_headway_p50_s]))
+		formatString: #,0
+		lineageTag: 33333333-0006-0000-0000-000000000023
+
+	measure 'Bunching %' = DIVIDE([Bunching Events], [Headway Baseline Sample])
+		formatString: 0.0%
+		lineageTag: 33333333-0006-0000-0000-000000000024
+
+	measure 'Gapping %' = DIVIDE([Gapping Events], [Headway Baseline Sample])
+		formatString: 0.0%
+		lineageTag: 33333333-0006-0000-0000-000000000025
+
+	column _dummy
+		dataType: int64
+		isHidden
+		lineageTag: 33333333-0006-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = { 1 }
+

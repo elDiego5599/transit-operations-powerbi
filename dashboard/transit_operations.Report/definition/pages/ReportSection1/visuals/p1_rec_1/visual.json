@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "p1_rec_1",
+  "position": {
+    "x": 20,
+    "y": 496,
+    "z": 11000,
+    "height": 208,
+    "width": 400,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "1. Reinforce PM Peak Rail & Green Line E (16:00-17:00)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Green Line E (37.9% on-time, 20.5% gapping, n=17,168) and Red Line (43.8% on-time, 15.4% gapping, n=18,400) drive high-volume delays during weekday 16:00-17:00 (51.9%-53.8% system on-time). Action: add peak short-turn trains and prioritize signal clearance.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

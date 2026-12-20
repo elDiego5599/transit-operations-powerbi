@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "p1_rec_3",
+  "position": {
+    "x": 860,
+    "y": 496,
+    "z": 13000,
+    "height": 208,
+    "width": 400,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "3. Audit Schedule Baseline on Route 37 & AM Peak 08:00",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Route 37 has the worst system shortfall (-21.2 pp, 35.5% on-time, 24.8% gapping, n=1,031), while weekday 08:00 is the lowest single hour (51.2%, n=4,560). Action: recalibrate running times on Route 37 before adding fleet.",
+                    "textStyle": {
+                      "fontSize": "10pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

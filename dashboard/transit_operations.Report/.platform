@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "transit_operations"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8f2b9d1a-4c3e-4a7b-9e12-222222222201"
+  }
+}
