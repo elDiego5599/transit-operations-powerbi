@@ -3,9 +3,9 @@
   "name": "p2_slicer_mode",
   "position": {
     "x": 905,
-    "y": 12,
+    "y": 10,
     "z": 3000,
-    "height": 56,
+    "height": 60,
     "width": 175,
     "tabOrder": 3000
   },
@@ -53,7 +53,21 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Mode'"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }

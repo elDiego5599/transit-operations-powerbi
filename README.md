@@ -57,10 +57,12 @@ Star schema, two facts at different grains:
 
 1. Run `export_marts.py` against the pipeline warehouse (read-only) to regenerate `data/`.
 2. Run `python baseline_metrics.py` (and `python -m unittest discover -s tests -p "test_baseline_metrics.py"`) to verify reference totals from `data/`.
-3. Open `dashboard/transit_operations.pbip` in Power BI Desktop (Windows) and refresh. See [docs/model.md](docs/model.md) for the star schema and DAX definitions.
+3. Open `dashboard/transit_operations.pbip` in Power BI Desktop (Windows).
+4. If your clone is in a different folder, update the `DataDir` Power Query parameter (Home -> Transform data -> Edit parameters, or `dashboard/transit_operations.SemanticModel/definition/expressions.tmdl`, currently set to `c:\Users\Diego\Documents\transit-operations-powerbi\data`) to point to your local `data/` directory, then refresh. See [docs/model.md](docs/model.md) for the star schema and DAX definitions.
 
 ## Limits
 
 - Fixed three-week snapshot, not a live report.
 - Headway events cover 157 routes with uneven sample sizes, so the report shows the sample size next to each headway metric; on-time covers 159.
 - Bunching is near zero on rail, so it supports diagnosis but not route ranking.
+- Slicer placeholder text (`Todas`) and decimal separators (`,`) follow the Power BI Desktop display locale of the machine capturing the screenshots; the semantic model itself uses `en-US`.

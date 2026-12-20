@@ -3,9 +3,9 @@
   "name": "p2_slicer_period",
   "position": {
     "x": 1090,
-    "y": 12,
+    "y": 10,
     "z": 4000,
-    "height": 56,
+    "height": 60,
     "width": 170,
     "tabOrder": 4000
   },
@@ -53,7 +53,21 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Period'"
+                }
+              }
+            },
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
                 }
               }
             }

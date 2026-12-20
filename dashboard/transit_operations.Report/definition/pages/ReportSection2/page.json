@@ -16,7 +16,7 @@
                 "Entity": "dim_route"
               }
             },
-            "Property": "route_short_name"
+            "Property": "route_label"
           }
         },
         "type": "Categorical",

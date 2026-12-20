@@ -5,7 +5,9 @@
 Dimensions (1 side, single-direction filter):
 - `dim_date` (`service_date` PK, `day_type`)
 - `dim_hour` (`hour` PK, `period`)
-- `dim_route` (`route_id` PK, `route_short_name`, `route_long_name`, `mode`, `route_type`, `route_color`)
+- `dim_route` (`route_id` PK, `route_short_name`, `route_long_name`, `mode`, `route_type`, `route_color`, `route_label`)
+
+Note: `route_label` is added in Power Query to fall back to `route_id` when `route_short_name` is blank (`Blue`, `Mattapan`, `Orange`, `Red`). Auto date/time is disabled (`__PBI_TimeIntelligenceEnabled = 0`) so no hidden `LocalDateTable_*` tables are generated.
 
 Facts (many side):
 - `fact_route_hour`: grain `(service_date, route_id, direction_id, local_hour, station_id)`
@@ -53,6 +55,9 @@ IF([Valid Adherence Obs] >= 100 && [Shortfall (pp)] >= 0.10, 1, 0)
 
 Critical Routes Count =
 COUNTROWS(FILTER(VALUES(dim_route[route_id]), [Is Critical Route] = 1))
+
+Critical Flag =
+IF(ISINSCOPE(dim_route[route_label]), [Is Critical Route], [Critical Routes Count])
 
 Headway Sample Size = COUNTROWS(fact_headway)
 
